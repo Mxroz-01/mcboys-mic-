@@ -65,6 +65,7 @@ impl MdxApp {
             smooth_out: 0.0,
             logo_tex,
             dirty_save: false,
+            new_clip_path_buf: String::new(),
         };
         app.refresh_devices();
         app
