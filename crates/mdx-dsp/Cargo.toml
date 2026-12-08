@@ -1,0 +1,8 @@
+[package]
+name = "mdx-dsp"
+version = "3.0.0"
+edition = "2021"
+
+[dependencies]
+symphonia = { version = "0.5", default-features = false, features = ["mp3", "wav", "pcm", "aac", "isomp4"] }
+serde = { version = "1.0", features = ["derive"] }
