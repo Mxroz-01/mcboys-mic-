@@ -33,6 +33,8 @@ pub struct MdxApp {
     smooth_out: f32,
     logo_tex: Option<TextureHandle>,
     dirty_save: bool,
+    #[cfg_attr(not(target_os = "android"), allow(dead_code))]
+new_clip_path_buf: String,
 }
 
 impl MdxApp {
